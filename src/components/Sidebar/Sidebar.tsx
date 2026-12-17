@@ -22,7 +22,6 @@ const NAV_ITEMS: NavItem[] = [
   { to: '/photos', icon: 'images', label: 'Photography' },
   { to: '/blog', icon: 'book', label: 'Musings' },
   { to: '/complaints', icon: 'megaphone', label: 'Complaints' },
-  { to: '/sandbox', icon: 'th-large', label: 'Sandbox' },
   { to: '/about', icon: 'user', label: 'About' },
 ];
 
@@ -38,6 +37,7 @@ const ADMIN_NAV_ITEMS: NavItem[] = [
   { to: '/admin/upload', icon: 'images', label: 'Upload Photos' },
   { to: '/admin/images', icon: 'image', label: 'Image Library' },
   { to: '/admin/logs', icon: 'list', label: 'Upload Logs' },
+  { to: '/sandbox', icon: 'th-large', label: 'Sandbox' },
 ];
 
 interface NavLinkProps {
